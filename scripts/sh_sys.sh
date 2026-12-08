@@ -5,6 +5,7 @@ apt-get install \
     ca-certificates \
     curl \
     gnupg2 \
+    ripgrep \
     software-properties-common -y
 
 
